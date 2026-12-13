@@ -1,4 +1,4 @@
-Hey, I'm umar, I started out building websites, got curious about blockchain, and somewhere along the way, Rust became my favorite language.
+Hey, I'm Umar Sheik, I started out building websites, got curious about blockchain, and somewhere along the way, Rust became my favorite language.
 
 These days, I spend most of my time building developer tools, exploring security, and figuring out how things work and how they break.
 
