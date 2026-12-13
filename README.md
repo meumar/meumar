@@ -1,28 +1,16 @@
-# Hey, I'm Umar Sheik 👋
+Hey, I'm umar, I started out building websites, got curious about blockchain, and somewhere along the way, Rust became my favorite language.
 
-**Blockchain Engineer | Rust · Solana · Full-Stack Development**
+These days, I spend most of my time building developer tools, exploring security, and figuring out how things work and how they break.
 
-I build blockchain tools, explore smart contract security, and develop scalable applications. I enjoy working close to the code, finding vulnerabilities, and building things that solve real problems.
+#### Currently interested in
 
-### ⚡ What I Work On
+- Rust and systems programming
+- Fuzzing and security tooling
+- Blockchain infrastructure
+- Automating things I'd rather not do twice
 
-* 🔐 **Blockchain Security** — Smart contract auditing, security tooling, and static analysis
-* 🦀 **Rust & Solana** — On-chain programs, developer tools, and verification
-* 🌐 **Full-Stack Development** — React, Next.js, Vue, Node.js, and MongoDB
+Outside of work, I build things out of curiosity. Some become useful tools, some remain experiments. Either way, I learn something.
 
-### 🛠️ Tech Stack
+Have something interesting in mind? Let's build it together.
 
-`Rust` `Solana` `Anchor` `TypeScript` `React` `Next.js` `Vue` `Node.js` `MongoDB` `Docker`
-
-### 🚀 Featured Projects
-
-* **NFT Marketplace** — Solana, Anchor, and Metaplex
-* **Swap Profit** — Finding better token swap rates on Solana
-* **Multisig Wallet** — Multi-signature wallet built on Solana
-* **Tic-Tac-Toe** — On-chain betting game
-
-### 🤝 Let's Connect
-
-Explore my projects and experiments on [GitHub](https://github.com/meumar).
-
-Always building, learning, and breaking things (securely). 🦀
+*Always curious. Occasionally breaking things.*
