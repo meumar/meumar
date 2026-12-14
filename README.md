@@ -13,4 +13,7 @@ Outside of work, I build things out of curiosity. Some become useful tools, some
 
 Have something interesting in mind? Let's build it together.
 
+[Website](https://meumar.btb.ind.in/) · [LinkedIn](https://www.linkedin.com/in/meumarsheik)
+
 *Always curious. Occasionally breaking things.*
+
